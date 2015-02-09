@@ -1,0 +1,12 @@
+- [ ] Viimistleda prototüüpi
+- [ ] Projektiplaan
+ - [ ] 2.etapp
+ - [ ] 3.etapp
+ - [ ] 4.etapp
+ - [ ] 5.etapp
+ - [ ] 6.etapp
+- [ ] Platvormi ja githubi ühendamine
+ - [ ] Vladislav
+ - [ ] Kevin
+ - [ ] Joonas
+- [ ] Arhitektuursed otsused
