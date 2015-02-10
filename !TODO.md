@@ -13,7 +13,7 @@
  - [ ] Kontroll
 
 - [ ] Platvormi ja githubi ühendamine
- - [ ] Vladislav
+ - [x] Vladislav
  - [ ] Kevin
  - [x] Joonas
 
