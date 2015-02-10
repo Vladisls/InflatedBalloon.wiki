@@ -1,4 +1,4 @@
-- [x] Viimistleda prototüüp (Vladislav)
+- [ ] Viimistleda prototüüp (Vladislav)
 - [ ] Projektiplaan
  - [ ] 2.etapp
  - [ ] 3.etapp
