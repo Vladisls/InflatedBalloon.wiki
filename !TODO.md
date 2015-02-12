@@ -1,5 +1,5 @@
 - [ ] Prototüüp (Vladislav)
- - [ ] Idee (Paberil)
+ - [x] Idee (Paberil)
  - [ ] Prototüübi valmistamine veebikeskkonnas
  - [ ] Kontroll
 
