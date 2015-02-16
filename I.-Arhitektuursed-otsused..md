@@ -2,7 +2,7 @@
      - PHP
 
 2) Kuhu on plaanis paigaldada testkeskkond?
-     - Math.ut serverisse laadime ülesse veebilehekülje
+     - Google AppEngine. (Math.ut)
 
 3) Valitud projekt: e-hääletus
 
