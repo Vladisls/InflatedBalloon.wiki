@@ -7,6 +7,7 @@ Rollid jagunevad meeskonnas võrdselt - kõik saavad ülesande ning lahendavad s
 Projekti aja panustamine on ilmselt üks keerulisemaid küsimusi millele vastata. Nimelt "time is of the essence" ning kõigil napib seda ühtlaselt alati. Eks alguses ole alati rohkem aega ning seega üritame peamised punktid alguses ära tõmmata, et hilisemalt lihtsam oleks. Arendustegevusega saame vast hakkama individuaalselt kodudes ning lahendame probleemid Skype vahendusel.
 
 **Meie meeskond:**
+
 1. Vladislav Stefanjok
 2. Kevin Kattai
 3. Joonas Kriisk
