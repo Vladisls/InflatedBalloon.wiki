@@ -16,16 +16,16 @@ Projekti aja panustamine on ilmselt üks keerulisemaid küsimusi millele vastata
 
 ---EDITED AREA ABOVE---
 ## **1.etapp** - Prototüüpimine
-- [x] Prototüübi loomine - Vladislav
-- [x] Versioonihalduse seadistamine - Team
-- [ ] Arhitektuursed otsused - Team
-- [x] Projektiplaan - Kevin
+- [x] Prototüübi loomine
+- [x] Giti loomine
+- [ ] Saada boonuspunkt
 
 ***
 ## **2.etapp** - 
 
-- [ ] Kasutades HTMLi & CSSi vahendeid, tõsta prototüübi funktsionaalsus reaalsele kuvale.
-- [ ] Muuta testversiooni, et rakenduse saaks sinna lisada
+- [x] Kasutades HTMLi & CSSi vahendeid, tõsta prototüübi funktsionaalsus reaalsele kuvale.
+- [x] Kirjutada projektiplaan
+- [ ] Saada boonuspunkt
 
 ***
 ## **3.etapp** -
