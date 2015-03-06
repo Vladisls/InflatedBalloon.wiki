@@ -13,8 +13,6 @@ Projekti aja panustamine on ilmselt üks keerulisemaid küsimusi millele vastata
 3. Joonas Kriisk
 
 
-
----EDITED AREA ABOVE---
 ## **1.etapp** - Prototüüpimine
 - [x] Prototüübi loomine
 - [x] Giti loomine
@@ -39,9 +37,3 @@ Projekti aja panustamine on ilmselt üks keerulisemaid küsimusi millele vastata
 - [ ] Rakenduse serveris kliendi päringuid teenindav funktsionaalsus
 - [ ] Võimalus andmete säilitamiseks ja pärimiseks andmebaasist
 - [ ] Otsingutulemused ja kasutatavad kuvad toetavad järjehoidjana kasutatavaid URLe.
-
-***
-## **5.etapp** -
-
-***
-## **6.etapp** -
