@@ -1,6 +1,6 @@
 ## **Projektiplaan**
 
-Otsustasime, et kodeerimiseosa teeme PHPs ning testkeskkonna loomiseks kasutame HTMLi ja CSSi võimalusi lisaks. Programmidena kasutame _Bracketsit_ ja _SourceTreed_, viimast selleks, et GitHUBi loodud faile ülesse laadida, commitida ning ka teiste committe endale tõmmata. 
+Otsustasime, et kodeerimiseosa teeme PHPs ning testkeskkonna loomiseks kasutame [HTMLi](http://en.wikipedia.org/wiki/HTML) ja [CSSi](http://en.wikipedia.org/wiki/Cascading_Style_Sheets) võimalusi lisaks. Programmidena kasutame _Bracketsit_ ja _SourceTreed_, viimast selleks, et GitHUBi loodud faile ülesse laadida, commitida ning ka teiste committe endale tõmmata. 
 
 Rollid jagunevad meeskonnas võrdselt - kõik saavad ülesande ning lahendavad selle ära. Probleemide korral peame nõu ning abistame üksteist. Pole veel otseselt otsustanud, kuidas me nii täpselt rollid jaotame, et "üks tegeleb loogikaga ja teine välimusega", see selgub pigem rohkem progressi käigus, et mis kellelegi rohkem sobib. Projektile meil pealikku ei ole, kehtib demokraatia ning otsustame hääletuse abil (meid on 3, seega saame ilusti hääletada). Ülesandeid jaotame vastavalt raskusastemele ning oskustele - kui keegi tunneb ennast mõnes valdkonnas tugevamini, teeb tema tolle valdkonna ülesande. 
 
