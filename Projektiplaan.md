@@ -27,7 +27,7 @@ Projekti aja panustamine on ilmselt üks keerulisemaid küsimusi millele vastata
 
 ***
 ## **3.etapp** -
-- [ ] Valideerimine
+- [x] Valideerimine
 - [ ] Sorteerimine
 - [ ] Progressi kuva
 - [ ] AJAX päringud
