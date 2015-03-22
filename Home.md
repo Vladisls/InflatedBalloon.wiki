@@ -28,4 +28,4 @@ Liikmed:
 Etapid:
 
 1. [Prototüüpimine](https://pidoco.com/rabbit/api/prototypes/135244/pages/page0001.xhtml?api_key=N2omBMES1zcK6aAHWixHkwRYxBM8fThRi3zFU4Ma&mode=sketched)
-2. [Testkeskkond](http://kodu.ut.ee/~charen/) , [Projektiplaan](https://github.com/Vladisls/InflatedBalloon/wiki/Projektiplaan)
+2. [Testkeskkond](http://inflatedballoon.cs.ut.ee) , [Projektiplaan](https://github.com/Vladisls/InflatedBalloon/wiki/Projektiplaan)
