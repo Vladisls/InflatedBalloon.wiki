@@ -70,7 +70,7 @@ Optimiseerimine on ka üks vajalikest punktidest ning selle jaoks tegime lausa o
 
 ## Tulemused peale optimiseerimist
 
-Kuna meile meeldis rohkem rakendus LoadImpact otsustasime ühiselt, et teeme peale optimeerimist testid ka vaid LoadImpactis, mis peaks olema piisav, et jõudlustestide eest punkt kätte saada.
+Kuna meile meeldis rohkem rakendus LoadImpact otsustasime ühiselt, et teeme peale optimeerimist testid ka vaid LoadImpactis.
 
 TulemusPilt1
 TulemusPilt2
