@@ -2,19 +2,21 @@
 
 ***
 
-**Kasutatud tarkvara:** HttpRider
+**Kasutatud tarkvara:** HttpRider, LoadImpact (Veebipõhine)
 
 ***
 
 ## Sissejuhatus
 
-Jõudlustestide sooritamiseks kasutasime tarkvara HttpRider, mis tundus olevat üks vähestest tasuta võimalikest rakendustest, mis lubas korraga 20 testi sooritada.
+Jõudlustestide sooritamiseks kasutasime tarkvara HttpRider, mis tundus olevat üks vähestest tasuta võimalikest rakendustest, mis lubas korraga 20 testi sooritada. Lisaks kasutasime ka veebipõhist, LoadImpactit.
 
-HttpRideri jõudlustesti protseduur oli lihtne - esmalt tuli liikuda leheküljele, valida HttpRider-i tarkvaras nupp 'Start Recording' ning käia läbi leheküljel funktsioonid. Seejärel sooritati testid, 20 kasutajaga korraga ning kuvati tulemused.
+HttpRideri jõudlustesti protseduur oli lihtne - esmalt tuli liikuda leheküljele, valida HttpRider-i tarkvaras nupp 'Start Recording' ning käia läbi leheküljel funktsioonid. Seejärel sooritati testid, 20 kasutajaga korraga ning kuvati tulemused. HttpRideri puhul on oluline märkida, et kõik testid sooritati Londoni veebiserverist.
+
+Loadimpacti jõudlustesti protseduur oli veel lihtsam - tuli sisestada lehekülje aadress (http://eida.st/ib) ning seejärel tehti 20 useriga test koheselt ära. LoadImpacti puhul tuleks mainida, et jätsime sisse ka cssi ning javascripti kontrolli ning Loadimpact võimaldas teha n.ö _World_ testi mis katsetas erinevaid serverid üle maailma ning andis maailmapildi raames tulemuse, mitte ainult ühe serveri puhul.
 
 ***
 
-## Salvestamine
+## Salvestamine HttpRideris
 
 Liikumine oli lihtne:
 
@@ -34,9 +36,15 @@ Nüüd jooksutati seda tegevust nii nagu seda teeks 20 inimest korraga.
 ![httpriderresults](http://www.upload.ee/image/4715760/httptwo.PNG)
 _Pilt 1: HttpRider-i tulemused_
 
+![LoadImpactS1](http://www.upload.ee/image/4716564/l1one.PNG)
+_Pilt 2: LoadImpacti tulemused lehtede vaates_
+
+![LoadImpactS2](http://www.upload.ee/image/4716566/l1two.PNG)
+_Pilt 3: LoadImpacti tulemused graafiku vaates_
+
 ## Analüüs
 
-Nagu näha tulemuste pildilt katsetati erinevaid POST ja GET meetoteid, millest kõigi tulemused peale ühe olid OK. Ainus, mis andis NotFound tulemuse on teada viga seoses offline toe ehitusega ning see on meie lehe puhul veel arendusjärgus tegevus. 
+Nagu näha Pilt ühelt katsetati erinevaid POST ja GET meetoteid, millest kõigi tulemused peale ühe olid OK. Ainus, mis andis NotFound tulemuse on teada viga seoses offline toe ehitusega ning see on meie lehe puhul veel arendusjärgus tegevus. 
 
 Kui esmapilgul tundus jõudlustestide jooksutamine üsna lihtne tegevus siis pikema vaatluse tulemusena selgus, et see on üsna aeganõudev ning pikk ettevõtmine. Nimelt juba testide jooksutamine võtab päris palju aega ära erinevalt automaattestidest, kus reaalselt testi käigus sa konkreetselt näed ka kuidas testimisprotsess käib. Jõudlustestide puhul saab tegeleda vaid kogutud andmetega.
 
