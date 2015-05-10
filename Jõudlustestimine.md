@@ -38,5 +38,13 @@ _Pilt 1: HttpRider-i tulemused_
 
 Nagu näha tulemuste pildilt katsetati erinevaid POST ja GET meetoteid, millest kõigi tulemused peale ühe olid OK. Ainus, mis andis NotFound tulemuse on teada viga seoses offline toe ehitusega ning see on meie lehe puhul veel arendusjärgus tegevus. 
 
-Parima tulemuse sai valdavalt alla hääletamine, mille kiirus oli kõigist teistest vähemalt kaks korda parem. Kehveim tulemus ilmnes olevat välja logimisel ning teine halvim oli sisse logimine. See on ka loomulik kuna need tegevused on kindlasti kõige resursinõudvamad tegevused meie leheküljel, sest see on üks neist tegevusest mis täies osas kasutab MVC (_model-view-controller_) mudelit - luuakse ühendus andmebaasiga, muudetakse sessiooni ning leheküljel kuvatakse rohkem infot.
+Kui esmapilgul tundus jõudlustestide jooksutamine üsna lihtne tegevus siis pikema vaatluse tulemusena selgus, et see on üsna aeganõudev ning pikk ettevõtmine. Nimelt juba testide jooksutamine võtab päris palju aega ära erinevalt automaattestidest, kus reaalselt testi käigus sa konkreetselt näed ka kuidas testimisprotsess käib. Jõudlustestide puhul saab tegeleda vaid kogutud andmetega.
+
+Esmalt tuleks kindlasti ära mainida lisaks veel, et vaatlusest jäi välja css, javascript ja kõiksugused pildid. Kogu testimise tegime ära PHP meetodeid kasutades, kuna otseselt ülesanne ei püstitanud kirjeldust, et mida vaja ning mida mitte testida on, seega leidsime, et PHP võiks olla piisav mida katsetada.
+
+Parima tulemuse sai valdavalt alla hääletamine, mille kiirus oli kõigist teistest vähemalt kaks korda parem. Seda kindlasti põhjustab ka see, et hääletamine on väga hästi osadeks jaotunud ning hääletamise tegevuses suurema töö teeb ära javascript ning PHP osa on vaid minimaalne.
+
+Keskmise tulemuse saavutas ootuspäraselt lehekülje esialgne kuvamine ning registreerimine. Huvitav fenomen antud testi puhul ilmnes, et ülesse hääletamine võttis tunduvalt kauem aega kui alla hääletamine. See võis olla tingitud ka sellest, et kuna salvestamisel oli mul juba alla oli eelmise testi kägius hääletatud ent ülesse jäi hääletamata.
+
+Kehveim tulemus ilmnes olevat välja logimisel ning teine halvim oli sisse logimine. See on ka loomulik kuna need tegevused on kindlasti kõige resursinõudvamad tegevused meie leheküljel, sest see on üks neist tegevusest mis täies osas kasutab MVC (_model-view-controller_) mudelit - luuakse ühendus andmebaasiga, muudetakse sessiooni ning leheküljel kuvatakse rohkem infot.
 
