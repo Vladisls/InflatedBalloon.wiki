@@ -55,13 +55,11 @@ Keskmise tulemuse saavutas ootuspäraselt lehekülje esialgne kuvamine ning regi
 
 Kehveim tulemus ilmnes olevat välja logimisel ning teine halvim oli sisse logimine. See on ka loomulik kuna need tegevused on kindlasti kõige resursinõudvamad tegevused meie leheküljel, sest see on üks neist tegevusest mis täies osas kasutab MVC (_model-view-controller_) mudelit - luuakse ühendus andmebaasiga, muudetakse sessiooni ning leheküljel kuvatakse rohkem infot.
 
-Pilt number kaks ja number kolm on tehtud LoadImpacti veebiteenust kasutades.
+Pilt number kaks on tehtud LoadImpacti veebiteenust kasutades.
 
 Erinevalt HttpRiderist, kus valisime Londoni serveri asukohaks kasutas LoadImpact erinevaid serverid üle maailma. Sellest tingituna saime ka halvemad testimise tulemused, sest katsetades Brasiilia serveriga ongi ühendus Eesti serverisse aeglasem. Lisaks sellele kasutasime LoadImpacti puhul ka .js ja .css failide testimist erinevalt HttpRiderist, kus me testisime vaid PHP koodi.
 
-Kõige suuremaks proovikiviks oli loomulikult lehekülje enda laadimine esialgu, mis võttis keskmiselt kõige kauem aega. Järgmisena võttis palju aega bootstrap-min.css faili laadimine. See on samas ka loomulik, sest bootstrap on väga dünaamiline ning see css fail sisaldab endas väga palju erinevaid elemente ning on väga pikk.
-
-Nagu näha pilt kahelt, tuleb ka siin testis välja see, et lähedal oleva serveri kaudu tehtud ühendused on kiiremad, kui kaugemal (Dublinist on paljud ühendused) ning see test andis parima tulemuse voting.js laadimisele. 
+Suurimaks proovikiviks oli leheküljel bootstrap-mini laadimine. See on samas ka loomulik, sest bootstrap on väga dünaamiline ning see css fail sisaldab endas väga palju erinevaid elemente ning on väga pikk. 
 
 ## Optimiseerimine
 
