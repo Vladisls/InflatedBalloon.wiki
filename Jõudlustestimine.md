@@ -56,3 +56,5 @@ Keskmise tulemuse saavutas ootuspäraselt lehekülje esialgne kuvamine ning regi
 
 Kehveim tulemus ilmnes olevat välja logimisel ning teine halvim oli sisse logimine. See on ka loomulik kuna need tegevused on kindlasti kõige resursinõudvamad tegevused meie leheküljel, sest see on üks neist tegevusest mis täies osas kasutab MVC (_model-view-controller_) mudelit - luuakse ühendus andmebaasiga, muudetakse sessiooni ning leheküljel kuvatakse rohkem infot.
 
+## Optimiseerimine
+
