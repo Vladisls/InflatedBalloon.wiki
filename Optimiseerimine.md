@@ -53,4 +53,6 @@ See on ka tore peatükk meie vajalikest nõuetest ent seda hetkel me parandama e
 
 ## Kui nüüd sai optimeeritud..
 
- Display results here
+ ![Optimiseeritud](http://www.upload.ee/image/4716856/newthing.PNG)
+
+Optimiseerimise tulemusena saime puntkiskaalale 89/100 varasema 75/100, mis on 14% tõus ning peaks olema piisavalt korralik arvestades seda, et javascripti tugi jäi hetkel muutmata ning HTML-i ei muudetud kompaktsemaks (kuna optimeerimise ajal tegime HTML-iga paralleelselt tööd ei tahtnud andmeid kaotada).
