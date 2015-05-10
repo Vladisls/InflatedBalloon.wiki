@@ -21,3 +21,5 @@ Tulemusteks saime:
 
 [Report](https://www.dropbox.com/s/5d86qe9q43xpmoh/Test_results.html?dl=0)
 
+Lähem tutvustus meie testidele !! :
+[Selgitus](https://www.dropbox.com/s/5d5uebjrc8vhe4g/Sheet%20-%20Sheet1.pdf?dl=0)
