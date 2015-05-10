@@ -11,7 +11,13 @@ Case No	Description
 6. Kasutajaid saab teha
 
 ![Case No 1](http://puu.sh/hICON/e570e2bdbe.png)
-![Case No 1](http://puu.sh/hICON/e570e2bdbe.png)
-![Case No 1](http://puu.sh/hICON/e570e2bdbe.png)
-![Case No 1](http://puu.sh/hICON/e570e2bdbe.png)
-![Case No 1](http://puu.sh/hICON/e570e2bdbe.png)
+![Case No 2](http://puu.sh/hICVa/872e06fd77.png)
+![Case No 3](http://puu.sh/hICXZ/58f8330476.png)
+![Case No 4](http://puu.sh/hID0A/d10d11a207.png)
+![Case No 5](http://puu.sh/hID2K/4354916e9e.png)
+![Case No 6](http://puu.sh/hID4j/283f777553.png)
+
+Tulemusteks saime:
+
+[Report](https://www.dropbox.com/s/5d86qe9q43xpmoh/Test_results.html?dl=0)
+
