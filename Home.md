@@ -32,3 +32,4 @@ Etapid:
 3. HTML valideerimine, andmete küsimine andmebaasist. 
 4. Facebook audentimine (2.1) @ [LINK](http://eida.st/ib/assets/fb-test/), Registreerimine (1.1)
 5. Agregeeritud andmete esitamine, AJAX kasutamine, Funktsionaalne konfidentsiaalsus
+5. Agregeeritud andmete esitamine ( Erakondade häälte lugemine ), Andmebaasi andmete esitamine (sh. JOIN lause), Jõudlustestid (tähtajaline, 6. etapp), Automaattestid (tähtajaline, 6. etapp)
