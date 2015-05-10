@@ -36,11 +36,10 @@ Nüüd jooksutati seda tegevust nii nagu seda teeks 20 inimest korraga.
 ![httpriderresults](http://www.upload.ee/image/4715760/httptwo.PNG)
 _Pilt 1: HttpRider-i tulemused_
 
-![LoadImpactS1](http://www.upload.ee/image/4716564/l1one.PNG)
+![LoadImpactS1](http://www.upload.ee/image/4717095/ennetesti.PNG)
 _Pilt 2: LoadImpacti tulemused lehtede vaates_
 
-![LoadImpactS2](http://www.upload.ee/image/4716566/l1two.PNG)
-_Pilt 3: LoadImpacti tulemused graafiku vaates_
+
 
 ## Analüüs
 
@@ -72,8 +71,9 @@ Optimiseerimine on ka üks vajalikest punktidest ning selle jaoks tegime lausa o
 
 Kuna meile meeldis rohkem rakendus LoadImpact otsustasime ühiselt, et teeme peale optimeerimist testid ka vaid LoadImpactis.
 
-TulemusPilt1
-TulemusPilt2
+![LoadImpactS1](http://www.upload.ee/image/4716564/l1one.PNG)
+_Pilt 3: LoadImpacti tulemused lehe vaates_
+![LoadImpactS2](http://www.upload.ee/image/4716566/l1two.PNG)
+_Pilt 4: LoadImpacti tulemused graafiku vaates_
 
-Nagu näha.. (tekst mis juhtus peale optimiseerimist)
-
+Nagu näha muutusid kõik tulemused optimiseerimise tulemusena tunduvalt paremaks. 
