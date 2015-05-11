@@ -47,8 +47,6 @@ Pilt number üks kajastab tulemust, kus katsetati erinevaid POST ja GET meetotei
 
 Kui esmapilgul tundus jõudlustestide jooksutamine üsna lihtne tegevus siis pikema vaatluse tulemusena selgus, et see on üsna aeganõudev ning pikk ettevõtmine. Nimelt juba testide jooksutamine võtab päris palju aega ära erinevalt automaattestidest, kus reaalselt testi käigus sa konkreetselt näed ka kuidas testimisprotsess käib. Jõudlustestide puhul saab tegeleda vaid kogutud andmetega.
 
-Esmalt tuleks kindlasti ära mainida lisaks veel, et vaatlusest jäi välja css, javascript ja kõiksugused pildid. Kogu testimise tegime ära PHP meetodeid kasutades, kuna otseselt ülesanne ei püstitanud kirjeldust, et mida vaja ning mida mitte testida on, seega leidsime, et PHP võiks olla piisav mida katsetada.
-
 Parima tulemuse sai valdavalt alla hääletamine, mille kiirus oli kõigist teistest vähemalt kaks korda parem. Seda kindlasti põhjustab ka see, et hääletamine on väga hästi osadeks jaotunud ning hääletamise tegevuses suurema töö teeb ära javascript ning PHP osa on vaid minimaalne.
 
 Keskmise tulemuse saavutas ootuspäraselt lehekülje esialgne kuvamine ning registreerimine. Huvitav fenomen antud testi puhul ilmnes, et ülesse hääletamine võttis tunduvalt kauem aega kui alla hääletamine. See võis olla tingitud ka sellest, et kuna salvestamisel oli mul juba alla oli eelmise testi kägius hääletatud ent ülesse jäi hääletamata.
