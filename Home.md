@@ -28,7 +28,7 @@ Liikmed:
 Etapid:
 
 1. [Prototüüpimine](https://pidoco.com/rabbit/api/prototypes/135244/pages/page0001.xhtml?api_key=N2omBMES1zcK6aAHWixHkwRYxBM8fThRi3zFU4Ma&mode=sketched)
-2. [Testkeskkond](http://inflatedballoon.cs.ut.ee) , [Projektiplaan](https://github.com/Vladisls/InflatedBalloon/wiki/Projektiplaan)
+2. [Testkeskkond](http://eida.st/ib) , [Projektiplaan](https://github.com/Vladisls/InflatedBalloon/wiki/Projektiplaan)
 3. HTML valideerimine, andmete küsimine andmebaasist. 
 4. Facebook audentimine (2.1) @ [LINK](http://eida.st/ib/assets/fb-test/), Registreerimine (1.1)
 5. Agregeeritud andmete esitamine, AJAX kasutamine, Funktsionaalne konfidentsiaalsus
