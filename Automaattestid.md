@@ -1,4 +1,4 @@
-Oma veebirakenduse testimiseks tegime 6 _test casei_, et kontrollida oma lehe funktsionaalsust.
+Oma veebirakenduse testimiseks tegime 6 _test casei_, et kontrollida oma lehe funktsionaalsust. Selleks, et seda kasutada tuleb alla laadida Selenium IDE, millesse saab vastavad test cased sisestada ning jooksutada testi vajutades startile.
 
 ***
 
