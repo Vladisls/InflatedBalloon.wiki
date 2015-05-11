@@ -24,3 +24,6 @@ Tulemusteks saime:
 
 Lähem tutvustus meie testidele !! :
 [Selgitus](https://www.dropbox.com/s/5d5uebjrc8vhe4g/Sheet%20-%20Sheet1.pdf?dl=0)
+
+Testid:
+[Lae alla](http://kevin.planet.ee/files/Veebirakenduste-testid.rar)
