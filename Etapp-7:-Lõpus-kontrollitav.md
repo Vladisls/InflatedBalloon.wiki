@@ -9,13 +9,11 @@ Kuna koodis me muutusi see etapp ei teinud on ta jätkuvalt lahus ja valideeruv.
 
 ## BrowserShots
 
-
-Here Be BrowserShotsImage
+[Shots from different browsers](https://www.dropbox.com/sh/znklcpcf9ox7mv7/AAAVG7UAx8uNVVqBH-QLW0B8a?dl=0)
 
 ## Töötab igas suuruses (skaleeruv)
 
-https://www.dropbox.com/sh/znklcpcf9ox7mv7/AAAVG7UAx8uNVVqBH-QLW0B8a?dl=0
-Here be shots from different sizes
+
 
 ## Käskude POST & GET korrektne kasutamine ning URI-de kasutamine
 
