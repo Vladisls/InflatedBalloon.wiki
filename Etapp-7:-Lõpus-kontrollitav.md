@@ -7,7 +7,9 @@
 
 Kuna koodis me muutusi see etapp ei teinud on ta jätkuvalt lahus ja valideeruv. Paraku on sellega ka pisikene mure nimelt pole me eelneva etapi eest veel selle koha pealt punkte saanud, seega ehk oleks võimalik ka need juurde saada?
 
-## BrowserShots
+## Veebilehitsejate tugi
+
+Veebilehitsejate tugede kontrolliks kasutasime peamiselt BrowserShoti ja CrossBrowserTooli. Testimisel läksid enim kasutusel olevad browserid. Nii töölaua kui mobiilsete seadmete levikust saavutasime vähemalt 75%. Browserid, mida testisime on väljatoodud all pool ning neist lisatud ka pildid, mis asuvad DropBoxis.
 
 1. Microsoft Internet Explorer 11.0
 2. Microsoft Internet Explorer 10.0
@@ -36,9 +38,11 @@ Kuna koodis me muutusi see etapp ei teinud on ta jätkuvalt lahus ja valideeruv.
 
 [Shots from different browsers](https://www.dropbox.com/sh/znklcpcf9ox7mv7/AAAVG7UAx8uNVVqBH-QLW0B8a?dl=0)
 
-## Töötab igas suuruses (skaleeruv)
+## Aknasuuruste tugi
 
-[Skaleeruvuse probleeme me ei leidnud](http://www.responsinator.com/?url=eida.st%2Fib)
+Meie veebileht on dünaamiliselt skaleeruv, kuid tegime ka igaks juhuks teste enimlevinud resolutsioonidel.
+
+[Erinevad aknasuurused](http://www.responsinator.com/?url=eida.st%2Fib)
 
 ## Käskude POST & GET korrektne kasutamine ning URI-de kasutamine
 
