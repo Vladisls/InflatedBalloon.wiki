@@ -18,7 +18,7 @@ Here be shots from different sizes
 ## Käskude POST & GET korrektne kasutamine ning URI-de kasutamine
 
 Nagu näha veebilehel tehtud käikudest kasutame POST ja GET käske, et suhelda andmebaasiga ning andmeid näidata kasutajale. POST ja GET käsud on selged, see tähendab, et näiteks kui toimub hääletus kellegi poolt on tegemist up_votega ning kui alla, siis down_votega. Neid näiteid on tohutult ning kõigi välja toomine võtaks liiga palju aega.
-![postget](http://kevin.planet.ee/images/POSTGET.png)
+![postget](http://kevin.planet.ee/images/POSTGET.PNG)
 
 
 
