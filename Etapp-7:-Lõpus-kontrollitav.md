@@ -9,7 +9,7 @@ Kuna koodis me muutusi see etapp ei teinud on ta jätkuvalt lahus ja valideeruv.
 
 ## BrowserShots
 
-![](https://www.dropbox.com/s/6e7p3g6qm4yqvvd/30143_windows_7__ie_9.0.png.jpg?dl=0)
+![](http://s21.postimg.org/7o549eahz/30143_windows_7_ie_9_0_png.jpg)
 Here Be BrowserShotsImage
 
 ## Töötab igas suuruses (skaleeruv)
