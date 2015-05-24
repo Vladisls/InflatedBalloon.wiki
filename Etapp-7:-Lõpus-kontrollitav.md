@@ -38,7 +38,7 @@ Kuna koodis me muutusi see etapp ei teinud on ta jätkuvalt lahus ja valideeruv.
 
 ## Töötab igas suuruses (skaleeruv)
 
-
+[Skaleeruvuse probleeme me ei leidnud](http://www.responsinator.com/?url=eida.st%2Fib)
 
 ## Käskude POST & GET korrektne kasutamine ning URI-de kasutamine
 
